@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
 
 
 # 👋 안녕하세요, yeejune입니다
@@ -151,5 +151,6 @@ Here are some ideas to get you started:
 <div align="center">
 
 *"보안은 기술이 아니라 사고방식이다"*
+-->
 
 </div>
